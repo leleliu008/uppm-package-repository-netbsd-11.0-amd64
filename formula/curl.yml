@@ -1,5 +1,5 @@
 summary: A command-line tool for transferring data from/to an HTTP, HTTPS or FTP server
 webpage: https://curl.se/
 version: 8.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.0-amd64/releases/download/2026.12.20/curl-8.23.0-netbsd-11.0-amd64.release.tar.xz
-bin-sha: 460871390e99d8344c50fd9541753d23461e2102aa7ffe8a7f8bffea309c78ad
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.0-amd64/releases/download/2026.12.26/curl-8.23.0-netbsd-11.0-amd64.release.tar.xz
+bin-sha: 40b1ad743f78d7e0d39946404d4ca2fe566fd5c8b5378eda1cb6819d0e5ffd5e

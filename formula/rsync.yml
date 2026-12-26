@@ -1,5 +1,5 @@
 summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
 version: 3.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.0-amd64/releases/download/2026.12.20/rsync-3.5.2-netbsd-11.0-amd64.release.tar.xz
-bin-sha: 274aff0c86decb2596b55cf74de9545753edcfb27b85c9a5f3930307095242df
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.0-amd64/releases/download/2026.12.26/rsync-3.5.2-netbsd-11.0-amd64.release.tar.xz
+bin-sha: d9cf9cbdd9b39981a4e50062feff3fad42673b461a7d81912ad667b8567e2b48
